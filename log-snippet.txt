@@ -1,0 +1,5 @@
+Attempted authentication failure analysis on WSL Ubuntu environment.
+
+SSH and local authentication failures were generated during testing. however, the WSL environment did not record failed authentication attempts in /var/log/auth.log or via faillog.
+
+This behaviour is consistent with known limitations of WSL, which isnt fully accurate to traditinoal Linux PAM logging
